@@ -1,0 +1,88 @@
+@media screen and (max-width : 1260px) {
+    footer .container{
+        gap: 1.5rem;
+    }
+    footer .subscribtion{
+        width: 100%;
+        order: 1;
+    }
+    footer .container .about, .cd {
+        width: calc(50% - calc(1.5rem / 2));
+    }
+    .contact .container form .inputs input{ 
+        /* problem */
+        width: 100%;
+    }
+}
+@media screen and (max-width : 991px) {
+    .home .container .contant h2, p , .btn-group{
+        width: 100%;
+        justify-content: center;
+    }
+    .home .container .contant .text-section{
+        width: 100%;
+        order: 1;
+        text-align: center;
+    }
+    .home .container .contant .img{
+        width: 100%;
+    }
+    .chefs .cards{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .chefs .cards .card{
+        width: calc(50% - calc(20px / 2));
+    }
+    .gallary .masonry{
+        column-count: 2;}
+}
+@media screen and (max-width : 767px){
+    footer .container .about, .cd, .subscribtion{
+        width: 100%;
+    }
+    footer .container .cd{
+        order: 2;
+    }
+    .chefs .cards .card{
+        width: 100%;
+    }
+    .gallary .masonry{
+        column-count: 1;}
+    .contact .details > div{
+        width: 100%;
+    }
+    /*  */
+    .hamburger {
+        display: block;
+    }
+    
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        background-color: white;
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        display: none;
+    }
+    
+      /* لما الـ checkbox يتعلم عليه */
+    #menu-toggle:checked + .hamburger + .nav-links {
+        display: flex;
+    }
+    /*  */
+
+
+}
+@media screen and (max-width : 575px){
+    footer .subscribtion .subscribtion-groub{
+        flex-wrap: wrap;
+    }
+    footer .subscribtion .subscribtion-groub input, button{
+        width: 100%;
+    }
+}
